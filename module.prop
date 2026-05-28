@@ -1,0 +1,6 @@
+id=wifi-reset-monitor
+name=WifiResetMonitor
+version=1.0.0
+versionCode=004
+author=zlo
+description="每隔10分钟检查WiFi连接状态，仅在WiFi开关开启但未连接时自动重启WiFi"
